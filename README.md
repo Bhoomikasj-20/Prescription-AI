@@ -70,4 +70,10 @@ The project is configured for seamless deployment on [Vercel](https://vercel.com
 
 ## 📸 Screenshots
 
-*(Add screenshots of the landing page, upload flow, and results view here)*
+<img width="1657" height="812" alt="image" src="https://github.com/user-attachments/assets/bbad964b-da9e-403b-b10a-3ccbfbf847ac" />
+<img width="1721" height="897" alt="Screenshot 2026-06-17 131453" src="https://github.com/user-attachments/assets/00660d68-799c-4f92-9d4d-6e4049e2068c" />
+<img width="1790" height="637" alt="Screenshot 2026-06-17 131514" src="https://github.com/user-attachments/assets/8c3def36-2725-44ba-925b-5b2faa2fe921" />
+<img width="1881" height="926" alt="Screenshot 2026-06-17 131212" src="https://github.com/user-attachments/assets/469a4d0b-0366-4881-9152-ea0a9c81a98f" />
+<img width="1583" height="840" alt="Screenshot 2026-06-17 131234" src="https://github.com/user-attachments/assets/5a22e922-c40d-44e5-b00b-3ccfceca17dc" />
+
+
